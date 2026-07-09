@@ -1,0 +1,2 @@
+# intelligence
+about ai
